@@ -16,7 +16,7 @@
 ## 三个部件
 
 - **Amane**：上游镜像，负责刮削、入库、转码与直出。本项目不改它。
-- **amane-user**：旁挂服务（8770），负责收藏、历史、首页聚合、图片与播放代理。需与 Amane 同机或共享同一个 data 目录，它直读 `amane.db`。
+- **amane-user**：旁挂服务（8770），负责收藏、历史、首页聚合、共演 / 分类检索、搜索联想、图片与播放代理（网盘源块缓存 + 并行预取）。需与 Amane 同机或共享同一个 data 目录，它直读 `amane.db`。
 - **Amane-Harmony**：手机上的 App，连上面两个服务。
 
 ## 架构
@@ -33,4 +33,4 @@ amane :8000（官方镜像）
 
 ## 版本
 
-当前文档对应 **2.2.0**。变更见 [CHANGELOG](https://github.com/dogmicats/Amane-Harmony/blob/main/CHANGELOG.md)。
+当前文档对应 **2.3.0**。变更见 [CHANGELOG](https://github.com/dogmicats/Amane-Harmony/blob/main/CHANGELOG.md)。
