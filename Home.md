@@ -28,7 +28,9 @@
 手机 App（ArkUI + mpv）
    │ 元数据 / 收藏 / 历史      │ 播放流（Range）
    ▼                          ▼
-amane-user :8770  ── ExtensionHost（actors / facets / subtitles）
+amane-user :8770  ── ExtensionHost（由 server/extensions.json 加载）
+                     ├─ actors / facets / subtitles / stills / highlights
+                     └─ trailers / collections / ratings / watch_later
    │ 只读 SQLite + HTTP
    ▼
 amane :8000（官方镜像）
